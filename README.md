@@ -1,10 +1,17 @@
-# QUBLOK tester feedback
+# QUBLOK public wallet alpha
 
-Try the [wallet preview](https://qublok-world-live.skynet-plex.workers.dev/wallet) or [explore the simulation](https://qublok.org/#explorer). The preview runs locally. Its test balance resets when you lock the demo. Shared public transfers are still in development. No tokens have cash value or convert into mainnet funds.
+[Open wallet](https://qublok-testnet-alpha.skynet-plex.workers.dev/) · [Watch Testnet 3D](https://qublok.org/testnet-3d) · [Report a problem](https://github.com/QUBLOK/testnet-feedback/issues/new/choose)
 
-1. Choose the preview without a passkey. Check the balance.
-2. Try a 10 tQ payment. Check the displayed recipient, amount and remaining balance.
-3. Lock the demo and reopen it. Was it clear what would reset?
+This public trial uses one ordering service. It is separate from our private validator trials and the World simulation. Test units have no cash value and cannot be exchanged for mainnet funds. The ledger may reset.
+
+## Try a signed transfer
+
+1. Create a disposable test wallet and claim 100 tQ.
+2. Switch to the second test wallet, create it and claim its 100 tQ. Choose Receive and copy its address.
+3. Return to the first wallet. Choose Send, paste the address and enter 10 tQ. Review the full address, then sign.
+4. Check recent activity in both wallets. Expect 90 and 110 tQ if nothing else was sent. Testnet 3D checks for new blocks every 30 seconds while visible.
+
+Wait a few seconds between actions. One claim per wallet. Maximum 100 tQ per transfer, 1,000 funded wallets and 10,000 blocks including claims. Clearing browser data loses access. No recovery, second approval or emergency freeze in this release. Addresses, signatures and amounts are public. Do not use personal data or real keys.
 
 [Report a bug or suggest an improvement](https://github.com/QUBLOK/testnet-feedback/issues/new/choose). Include device type, browser version, steps, expected result and actual result. Please write in any language.
 
