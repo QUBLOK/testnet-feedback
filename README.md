@@ -4,11 +4,13 @@
 
 This public trial uses one ordering service. It is separate from our private validator trials and the World simulation. Test units have no cash value and cannot be exchanged for mainnet funds. The ledger may reset.
 
-## Block verification in Alpha 02
+## Settlement in Alpha 03
 
-Each block is recorded by one service. Two test verifiers check the payment signature, balances, supply and order after recording. The wallet displays the highest block checked by both. A verifier may be offline or catching up. Payments can still be recorded and spent before verification. This is a centralised alpha with additional checks.
+From block 7, one coordinator proposes each transfer or faucet claim. Both test validators must sign before confirmed balances, activity and the [3D explorer](https://qublok.org/testnet-3d) update. Both validators are under one operator.
 
-Use **Details → Block attestations** to see the signatures for a block. The public [verification dashboard](https://qublok-testnet-alpha.skynet-plex.workers.dev/checks) shows heights, not device availability. If verification stalls, share the block number in an issue without any personal data.
+**Pending 0/2 or 1/2** means wait. New proposals pause for everyone while a block is pending. Do not resend. A submitted transfer may settle later even if you close your browser. Refresh to see the confirmed balance. If either validator is offline, there is no guaranteed completion time.
+
+**Finalised 2/2** means both signatures were checked. View Details → Block attestations or [block 8](https://qublok-testnet-alpha.skynet-plex.workers.dev/proof?h=8). [Validator heights](https://qublok-testnet-alpha.skynet-plex.workers.dev/checks) show progress, not uptime. For a persistent delay report the block number and approximate time, without keys or personal data.
 
 ## Try a signed transfer
 
@@ -17,7 +19,7 @@ Use **Details → Block attestations** to see the signatures for a block. The pu
 3. Return to the first wallet. Choose Send, paste the address and enter 10 tQ. Review the full address, then sign.
 4. Check recent activity in both wallets. Expect 90 and 110 tQ if nothing else was sent. Testnet 3D checks for new blocks every 30 seconds while visible.
 
-Wait a few seconds between actions. One claim per wallet. Maximum 100 tQ per transfer, 1,000 funded wallets and 10,000 blocks including claims. Clearing browser data loses access. No recovery, second approval or emergency freeze in this release. Addresses, signatures and amounts are public. Do not use personal data or real keys.
+Wait for 2/2 before each subsequent action. One claim per wallet. Maximum 100 tQ per transfer, 1,000 funded wallets and 10,000 blocks including claims. Clearing browser data loses access. No recovery, second approval or emergency freeze in this release. Addresses, signatures and amounts are public. Do not use personal data or real keys.
 
 [Report a bug or suggest an improvement](https://github.com/QUBLOK/testnet-feedback/issues/new/choose). Include device type, browser version, steps, expected result and actual result. Please write in any language.
 
