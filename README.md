@@ -4,6 +4,12 @@
 
 This public trial uses one ordering service. It is separate from our private validator trials and the World simulation. Test units have no cash value and cannot be exchanged for mainnet funds. The ledger may reset.
 
+## Block verification in Alpha 02
+
+Each block is recorded by one service. Two test verifiers check the payment signature, balances, supply and order after recording. The wallet displays the highest block checked by both. A verifier may be offline or catching up. Payments can still be recorded and spent before verification. This is a centralised alpha with additional checks.
+
+Use **Details → Block attestations** to see the signatures for a block. The public [verification dashboard](https://qublok-testnet-alpha.skynet-plex.workers.dev/checks) shows heights, not device availability. If verification stalls, share the block number in an issue without any personal data.
+
 ## Try a signed transfer
 
 1. Create a disposable test wallet and claim 100 tQ.
